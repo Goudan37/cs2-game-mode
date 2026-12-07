@@ -1,0 +1,14 @@
+# 运行时生成
+self_pid.txt
+done.flag
+run.log
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,12 @@
+# 统一换行符，避免 clone 后脚本编码/换行被改写
+* text=auto eol=lf
+
+# 批处理必须是 CRLF
+*.bat text eol=crlf
+
+# PowerShell 脚本保持原样（含 UTF-8 BOM）
+*.ps1 -text
+
+# 二进制/资源
+*.fac -text
+*.png binary
